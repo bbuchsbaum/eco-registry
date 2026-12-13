@@ -18,7 +18,7 @@
       "bidser::read_events",
       "bidser::read_confounds"
     ],
-    "last_updated": "2026-12-12T04:07:41.644Z"
+    "last_updated": "2026-12-13T04:07:43.235Z"
   },
   {
     "repo": "bbuchsbaum/caravan",
@@ -45,7 +45,7 @@
       "parade::grid",
       "parade::schema"
     ],
-    "last_updated": "2026-12-12T04:07:42.922Z"
+    "last_updated": "2026-12-13T04:07:44.196Z"
   },
   {
     "repo": "bbuchsbaum/delarr",
@@ -71,7 +71,7 @@
       "delarr::delarr_hdf5",
       "delarr::hdf5_writer"
     ],
-    "last_updated": "2026-12-12T04:07:44.480Z"
+    "last_updated": "2026-12-13T04:07:45.349Z"
   },
   {
     "repo": "bbuchsbaum/fmridesign",
@@ -96,7 +96,7 @@
       "fmridesign::sampling_frame",
       "fmridesign::contrast_weights"
     ],
-    "last_updated": "2026-12-12T04:07:47.543Z"
+    "last_updated": "2026-12-13T04:07:48.008Z"
   },
   {
     "repo": "bbuchsbaum/fmrihrf",
@@ -150,7 +150,7 @@
       "fmrihrf::plot_hrfs",
       "fmrihrf::list_available_hrfs"
     ],
-    "last_updated": "2026-12-12T04:07:48.732Z"
+    "last_updated": "2026-12-13T04:07:48.903Z"
   },
   {
     "repo": "bbuchsbaum/fmrireg",
@@ -213,7 +213,7 @@
       "merge_atlases",
       "filter_atlas"
     ],
-    "last_updated": "2026-12-12T04:07:57.548Z"
+    "last_updated": "2026-12-13T04:07:56.262Z"
   },
   {
     "repo": "bbuchsbaum/neuroim2",
